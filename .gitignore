@@ -1,0 +1,8 @@
+node_modules/
+.output/
+dist/
+.nitro/
+.vinxi/
+.sandbox/
+.env
+.DS_Store
